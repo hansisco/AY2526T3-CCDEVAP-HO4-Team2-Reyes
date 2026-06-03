@@ -21,9 +21,9 @@
         <div class="col-lg-4 col-12 mb-4">
             <div class="chart-card">
                 <h5>Lead Time vs Distance</h5>
-                <canvas id="scatterChart"></canvas>
+                <canvas id="scatterChart"></canvas><br>
                 <p class="text-left text-muted small">
-                    Scatter plot showing the relationship between lead time and trip distance
+                    Scatter plot showing the relationship between the number of days a reservation is made in advance and the distance of the trip. It helps identify whether longer trips tend to be booked earlier than shorter trips.
                 </p>
             </div>
         </div>
@@ -31,14 +31,20 @@
         <div class="col-lg-4 col-12 mb-4">
             <div class="chart-card">
                 <h5>Trip Cost Analysis</h5>
-                <canvas id="bubbleChart"></canvas>
+                <canvas id="bubbleChart"></canvas><br>
+                <p class="text-left text-muted small">
+                    Bubble chart illustrating the relationship between trip distance, lead time, and cost. The size of the bubbles represents the cost of the trip, allowing us to see if longer or earlier bookings tend to be more expensive.
+                </p>
             </div>
         </div>
 
         <div class="col-lg-4 col-12 mb-4">
             <div class="chart-card">
                 <h5>Reservation Duration</h5>
-                <canvas id="histogramChart"></canvas>
+                <canvas id="histogramChart"></canvas><br>
+                <p class="text-left text-muted small">
+                    Histogram showing the distribution of reservation durations. This helps understand how long reservations typically last before the trip date.
+                </p>
             </div>
         </div>
 
